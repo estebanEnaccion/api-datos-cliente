@@ -1,0 +1,26 @@
+openapi: 3.0.3
+info:
+  title: API Datos Cliente
+  description: API para obtener información del cliente
+  version: "1.0.0"
+servers:
+  - url: https://api.example.com/datos-cliente
+paths:
+  /cliente:
+    get:
+      summary: Obtener datos del cliente
+      description: Retorna información básica del cliente
+      responses:
+        '200':
+          description: Éxito
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id:
+                    type: string
+                  nombre:
+                    type: string
+                  email:
+                    type: string
