@@ -4,12 +4,19 @@ info:
   description: API para obtener información del cliente
   version: "1.0.0"
 servers:
-  - url: https://api.example.com/datos-cliente
+  - url: https://060b438a-2558-43a3-9ae7-15da4d1f6a98.mock.pstmn.io
 paths:
   /cliente:
     get:
       summary: Obtener datos del cliente
-      description: Retorna información básica del cliente
+      description: Retorna información básica del cliente buscado por RUT completo (sin puntos ni guion)
+      parameters:
+        - in: query
+          name: rut
+          schema:
+            type: string
+          required: true
+          description: RUT completo del cliente, sin puntos ni guion
       responses:
         '200':
           description: Éxito
